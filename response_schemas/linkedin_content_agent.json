@@ -1,0 +1,100 @@
+{
+  "agent_name": "LinkedIn Content Agent",
+  "agent_id": "698c3aafcf60b2902a4d2f93",
+  "agent_purpose": "Generate promotional LinkedIn posts with compelling copy, custom AI-generated images, and stock image suggestions",
+  "response_format": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "LinkedInPostResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "post_copy": {
+            "type": "string",
+            "description": "The complete LinkedIn post text with emojis, formatting, and hashtags"
+          },
+          "character_count": {
+            "type": "number",
+            "description": "Total character count of the post"
+          },
+          "ai_image_prompt": {
+            "type": "string",
+            "description": "The detailed prompt used to generate the custom image"
+          },
+          "stock_suggestions": {
+            "type": "array",
+            "description": "Array of 3-4 stock image concept suggestions",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "description": "Concept name"
+                },
+                "description": {
+                  "type": "string",
+                  "description": "What the image should depict"
+                },
+                "style_keywords": {
+                  "type": "string",
+                  "description": "Visual style hints"
+                }
+              },
+              "required": ["title", "description", "style_keywords"],
+              "additionalProperties": false
+            }
+          },
+          "tone_applied": {
+            "type": "string",
+            "description": "Which tone was used",
+            "enum": ["Professional", "Conversational", "Inspirational", "Bold"]
+          }
+        },
+        "required": ["post_copy", "character_count", "ai_image_prompt", "stock_suggestions", "tone_applied"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "sample_response_structure": {
+    "post_copy": "Engaging LinkedIn post text with emojis, line breaks, and hashtags...",
+    "character_count": 650,
+    "ai_image_prompt": "Professional promotional image showing [detailed visual description matching the post theme]",
+    "stock_suggestions": [
+      {
+        "title": "Team Collaboration",
+        "description": "Diverse team working together around a digital dashboard",
+        "style_keywords": "modern, professional, collaborative"
+      },
+      {
+        "title": "Innovation Visual",
+        "description": "Abstract representation of AI and technology integration",
+        "style_keywords": "futuristic, clean, tech-forward"
+      },
+      {
+        "title": "Success Moment",
+        "description": "Business professional celebrating achievement",
+        "style_keywords": "inspirational, warm, authentic"
+      }
+    ],
+    "tone_applied": "Conversational"
+  },
+  "image_output_enabled": true,
+  "image_output_config": {
+    "model": "gemini/gemini-3-pro-image-preview",
+    "credential_id": "lyzr_google"
+  },
+  "test_input_example": {
+    "product": "TaskFlow AI - AI-powered project management platform",
+    "target_audience": "Startup founders and product managers",
+    "key_benefits": [
+      "Saves 10+ hours per week",
+      "AI predicts project risks",
+      "Integrates with Slack, Asana, Jira",
+      "Real-time collaboration dashboard"
+    ],
+    "call_to_action": "Start free 14-day trial",
+    "tone": "Conversational"
+  },
+  "created_at": "2026-02-11T00:00:00Z"
+}

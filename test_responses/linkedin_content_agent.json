@@ -1,0 +1,79 @@
+{
+  "agent_name": "LinkedIn Content Agent",
+  "agent_id": "698c3aafcf60b2902a4d2f93",
+  "test_date": "2026-02-11",
+  "test_scenarios": [
+    {
+      "test_name": "AI Marketing Platform - Professional Tone",
+      "input": "Product: AI Marketing Platform, Benefits: Automate social media posts, Generate content 10x faster, Increase engagement by 50%, Audience: Marketers, CTA: Sign Up, Tone: Professional",
+      "response": {
+        "post_copy": "🚀 Ready to take your marketing to the next level?\n\nIntroducing our AI Marketing Platform - the ultimate solution for modern marketers who want to work smarter, not harder.\n\n✨ What you'll get:\n• Automate social media posts across all platforms\n• Generate content 10x faster than traditional methods\n• Increase engagement by 50% with AI-optimized copy\n\nStop spending hours on repetitive tasks. Let AI handle the heavy lifting while you focus on strategy and creativity.\n\n👉 Sign up now to experience AI-powered growth!\n\n#AIMarketing #DigitalMarketing #MarketingAutomation #ContentCreation #MarTech",
+        "character_count": 836,
+        "ai_image_prompt": "A sleek, modern dashboard interface showing AI-powered marketing automation tools, with vibrant charts displaying engagement growth, social media icons, and a professional color scheme of blues and whites, digital art style, clean and minimal design",
+        "stock_suggestions": [
+          {
+            "title": "Marketing Dashboard Analytics",
+            "description": "Professional business person reviewing marketing analytics on multiple screens with growth charts",
+            "style_keywords": "corporate, technology, data visualization, professional"
+          },
+          {
+            "title": "Social Media Automation",
+            "description": "Stylized illustration of automated social media posting across multiple platforms",
+            "style_keywords": "modern, digital, colorful icons, technology"
+          },
+          {
+            "title": "AI Technology Concept",
+            "description": "Abstract representation of artificial intelligence with neural networks and digital connectivity",
+            "style_keywords": "futuristic, blue and purple, high-tech, innovation"
+          },
+          {
+            "title": "Marketing Team Collaboration",
+            "description": "Diverse marketing team celebrating success with laptops and high-fives",
+            "style_keywords": "teamwork, success, modern office, diverse"
+          }
+        ],
+        "tone_applied": "Professional"
+      }
+    },
+    {
+      "test_name": "Executive Coaching Program - Inspirational Tone",
+      "input": "Product: Executive Coaching Program, Benefits: Leadership development, Strategic thinking skills, Work-life balance, Audience: Executives, CTA: Book Demo, Tone: Inspirational",
+      "response": {
+        "post_copy": "🌟 Ready to unlock your next level of leadership? 🌄\n\nGreat leaders aren't born—they're crafted through dedication, insight, and the right guidance.\n\n💡 Our Executive Coaching Program empowers you to:\n✓ Develop authentic leadership skills that inspire teams\n✓ Master strategic thinking for complex business challenges\n✓ Achieve true work-life balance without sacrificing success\n\nImagine leading with clarity, confidence, and purpose. That future starts today.\n\n📅 Book a Demo today and experience the future of executive leadership!\n\n#ExecutiveCoaching #LeadershipDevelopment #StrategicThinking #WorkLifeBalance #CLevelSuccess",
+        "character_count": 663,
+        "ai_image_prompt": "An inspiring image of a confident executive standing at a mountain summit during sunrise, wearing professional business attire, with arms raised in triumph, symbolizing leadership achievement and work-life balance, warm golden lighting, motivational and aspirational mood",
+        "stock_suggestions": [
+          {
+            "title": "Executive Leadership Success",
+            "description": "Professional executive in business suit standing confidently with city skyline background at golden hour",
+            "style_keywords": "inspirational, success, professional, sunset lighting"
+          },
+          {
+            "title": "Mentorship Coaching Session",
+            "description": "Executive coach and client in deep conversation, modern office setting with natural light",
+            "style_keywords": "professional, mentoring, thoughtful, natural light"
+          },
+          {
+            "title": "Strategic Planning Visualization",
+            "description": "Abstract concept of strategic thinking with chess pieces, business diagrams, and interconnected ideas",
+            "style_keywords": "strategic, conceptual, business, intelligence"
+          },
+          {
+            "title": "Work-Life Balance Harmony",
+            "description": "Professional enjoying peaceful moment outdoors with laptop, balancing nature and work",
+            "style_keywords": "balance, wellness, professional, peaceful"
+          }
+        ],
+        "tone_applied": "Inspirational"
+      }
+    }
+  ],
+  "field_types": {
+    "post_copy": "string - Complete LinkedIn post text with emojis, formatting, and hashtags",
+    "character_count": "number - Accurate count of characters in post_copy",
+    "ai_image_prompt": "string - Detailed prompt for AI image generation matching post theme",
+    "stock_suggestions": "array - 3-4 stock image concepts with title, description, and style_keywords",
+    "tone_applied": "string - The tone style used (Professional, Conversational, Inspirational, or Bold)"
+  },
+  "special_notes": "This is an IMAGE OUTPUT agent. The actual API response will include module_outputs.artifact_files array at the top level containing the generated promotional image file. The UI must handle both the standard response fields AND the module_outputs for image display."
+}
